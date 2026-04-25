@@ -30,7 +30,7 @@ export default function Login() {
       <div className="auth-header">
         <i className="fas fa-tools"></i>
         <div>
-          <h1>ADCH IT Helpdesk</h1>
+          <h1>HOSPITAL IT TICKETING SYSTEM</h1>
           <p>ICT Problem Reporting &amp; Tracking System</p>
         </div>
       </div>
@@ -52,7 +52,7 @@ export default function Login() {
               name="email"
               value={form.email}
               onChange={handleChange}
-              placeholder="your.email@adch.org"
+              placeholder="your.email@hospital.org"
               required
             />
           </div>
@@ -81,7 +81,7 @@ export default function Login() {
       </div>
 
       <footer className="auth-footer">
-        <p>ADCH IT Helpdesk System &bull; For ICT Issue Reporting &bull; Version 1.0</p>
+        <p>HOSPITAL IT TICKETING SYSTEM &bull; For ICT Issue Reporting &bull; Version 1.0</p>
       </footer>
     </div>
   );

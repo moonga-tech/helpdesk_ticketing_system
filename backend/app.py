@@ -6,7 +6,7 @@ import jwt
 import datetime
 
 app = Flask(__name__)
-JWT_SECRET = 'adch-helpdesk-jwt-secret-2024'
+JWT_SECRET = 'hospital-helpdesk-jwt-secret-2024'
 CORS(app, origins=['http://localhost:3000', 'http://127.0.0.1:3000'])
 
 DB = 'database.db'

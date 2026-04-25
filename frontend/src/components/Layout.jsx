@@ -20,7 +20,7 @@ export default function Layout({ children, activeSection }) {
         <div className="logo">
           <i className="fas fa-tools"></i>
           <div>
-            <h1>ADCH IT Helpdesk</h1>
+            <h1>HOSPITAL IT TICKETING SYSTEM</h1>
             <p>ICT Problem Reporting &amp; Tracking System</p>
           </div>
         </div>
@@ -84,7 +84,7 @@ export default function Layout({ children, activeSection }) {
       </div>
 
       <footer className="footer">
-        <p>ADCH IT Helpdesk System &bull; For ICT Issue Reporting &bull; Version 1.0</p>
+        <p>HOSPITAL IT TICKETING SYSTEM &bull; For ICT Issue Reporting &bull; Version 1.0</p>
       </footer>
     </div>
   );

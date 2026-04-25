@@ -36,7 +36,7 @@ export default function RegisterIT() {
       <div className="auth-header">
         <i className="fas fa-tools"></i>
         <div>
-          <h1>ADCH IT Helpdesk</h1>
+          <h1>HOSPITAL IT TICKETING SYSTEM</h1>
           <p>ICT Problem Reporting &amp; Tracking System</p>
         </div>
       </div>
@@ -58,7 +58,7 @@ export default function RegisterIT() {
 
           <div className="form-group">
             <label><i className="fas fa-envelope"></i> Email Address</label>
-            <input type="email" name="email" value={form.email} onChange={handleChange} placeholder="your.email@adch.org" required />
+            <input type="email" name="email" value={form.email} onChange={handleChange} placeholder="your.email@hospital.org" required />
           </div>
 
           <div className="form-group">
@@ -97,7 +97,7 @@ export default function RegisterIT() {
       </div>
 
       <footer className="auth-footer">
-        <p>ADCH IT Helpdesk System &bull; For ICT Issue Reporting &bull; Version 1.0</p>
+        <p>HOSPITAL IT TICKETING SYSTEM &bull; For ICT Issue Reporting &bull; Version 1.0</p>
       </footer>
     </div>
   );
